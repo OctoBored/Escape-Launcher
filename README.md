@@ -163,7 +163,7 @@ At the moment, it is just me working on this app so I would really appriciate it
 Star History
 </h1>
 
-[![Star History Chart](https://api.star-history.com/svg?repos=GeorgeClensy/Escape-Launcher&type=date&legend=top-left)](https://www.star-history.com/#GeorgeClensy/Escape-Launcher&type=date&legend=top-left)
+[![Star History Chart](https://star-history.dera.page/svg?repos=GeorgeClensy/Escape-Launcher&type=date&legend=top-left)](https://star-history.dera.page/#GeorgeClensy/Escape-Launcher&type=date&legend=top-left)
 
 <br />
 
